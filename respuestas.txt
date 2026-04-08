@@ -1,0 +1,79 @@
+1¿Qué es Next.js y por qué se dice que es el framework de React más popular? 
+es un framework de react mas popular para el desarrollo web creado por vercel, porque si necesitas hacer con React una pagina que se renderiza en el servidor que tenga buen SEO optimizaciones y rutas de Apis puedes utilizar Next.js 
+
+
+2 ¿Cuál es el comando exacto con npx para inicializar un proyecto de Next.js asegurando usar la última versión?
+npx create-next-app@latest nextjs-dashboard --example "https://github.com/vercel/next-learn/tree/main/dashboard/starter-example" --use-pnpm
+
+3 ¿Cuál es el comando utilizado para levantar el entorno de desarrollo y en qué puerto se ejecuta por defecto? 
+npm run dev
+
+4 ¿Qué función cumple el comando npm run build en un proyecto de Next.js? 
+ejecuta el modo de desarrollo 
+
+5 Describe para que sirven las carpetas, public y app
+public:se tendrán los archivos estáticos que queremos que esten como imágenes, videos, audios
+app:tendremos el archivo  más importante que es el page.tsx y cada vez que queramos crear una ruta en nuestra pagina vamos a crear un archivo page.tsx o page.js y dependiendo de la anidacion de las carpetas vamos a crear diferentes enrutamientos para nuestra aplicación 
+
+6 ¿Que es un CCS MODULE y como se usan? 
+es lo que va a detectar, que queremos utilizar ccs module.Un CSS Module es un archivo CSS (con extensión .module.css) que permite escribir estilos con alcance local por defecto.
+
+7 ¿Que hace el componente  Layout.tsx ? 
+envuelve nuestra aplicación y las rutas pero las rutas pueden que cambien 
+
+8 ¿Que es el enrutamiento ?
+es el proceso de seleccionar la mejor ruta para enviar paquetes de datos a través de una o mas redes desde un origen a un destino
+
+9 ¿Cual es la diferencia entre Image e img?
+
+Image es un componente de Next.js que optimiza imágenes automáticamente (lazy loading, cambio de tamaño, formatos modernos, evitar CLS). La etiqueta img es nativa de HTML sin optimizaciones automáticas.
+
+10 ¿Que es el Lazy Load?
+Es una técnica que retrasa la carga de recursos (como imágenes o componentes) hasta que realmente se necesitan
+
+11 Cual es el funcionamiento del siguiente codigo, en que momento se muestra cada imagen
+
+
+12 ¿Como funciona el enrutamiento en Next JS  ? 
+Usa enrutamiento basado en el sistema de archivos dentro de la carpeta app. Cada carpeta representa un segmento de ruta y dentro se coloca un archivo page.js (o page.tsx) que exporta el componente a mostrar. 
+
+13 ¿Que es una ruta en el contexto web y donde las hemos visto en la clase ? 
+Una ruta es la dirección URL que identifica un recurso o página específica en un sitio web.En la clase las vimos en la barra de direcciones del navegador 
+
+14 ¿Que arrojo a MiduDev el localhost:300/dashboard, donde hemos visto esos errores en la clase ? 
+Al intentar acceder a /dashboard sin haber creado la ruta correspondiente, arrojó un error 404 (página no encontrada)
+
+15 ¿Que arrojo a MiduDev el localhost:300/dashboard, donde hemos visto esos errores en la clase ? 
+
+16 ¿Que  es el File System Routing?
+Es el sistema de enrutamiento donde la estructura de carpetas y archivos define directamente las rutas de la aplicación.
+
+17 ¿Como funcionan las rutas anidadas?
+Se crean anidando carpetas dentro de otras 
+
+18 ¿Investiga por que es necesario esto ?
+En Next.js (y React), export default function es necesario para que el framework pueda importar el componente automáticamente al hacer el enrutamiento o reconocer páginas/layouts. Es la forma estándar de exponer un componente como el principal de un archivo.
+
+19 ¿Para que sirve el componente Link?
+Permite la navegación entre rutas de Next.js sin recargar toda la página
+
+20 ¿Que se carga cuando usamos <a> y que cuando se usa <link> ?
+<a>: Recarga toda la página desde el servidor.
+
+<Link>: Navega solo los componentes necesarios (sin recargar), manteniendo el estado de la aplicación y precargando la página destino en segundo plano.
+
+21 ¿Investiga que es un Hook?
+Un Hook es una función especial de React que permite "engancharse" a características internas como estado (useState), efectos (useEffect), dentro de componentes funcionales.
+
+22 ¿Que hooks usa Midu?
+En el tutorial (parte que muestran las capturas) usa principalmente usePathname, que es un hook de Next.js para obtener la ruta actual. También puede usar useState y useEffect según avanza el curso.
+
+23 ¿Por que ocurre el siguiente error?
+Ocurre porque usePathname es un hook que depende del navegador, pero se está ejecutando en un componente de servidor por defecto.
+
+24 ¿Es posible ejecutar los componentes de react en el cliente y el servidor?
+Sí. Next.js permite por defecto que los componentes se ejecuten en el servidor (Server Components), pero si necesitas interactividad (hooks, eventos del navegador), puedes marcarlos como Client Components con "use client".
+
+
+25 ¿Que es el code splitting?
+El code splitting (división de código) es una técnica que consiste en dividir el código JavaScript de una aplicación en múltiples archivos (bundles) más pequeños, en lugar de entregar un único archivo gigante.
